@@ -201,7 +201,7 @@ const data: FolderType[] = [
         fileId: "1M_INPl6e1IXWSU5TCrnTMiCZrlSoaCwD",
       },
       {
-        name: "School Leaving certificate",
+        name: " Sample School Leaving certificate",
         type: "pdf",
         fileId: "1ozBVKk0mff9fSxPFKnvYBd5aMu8vd_zf",
       },
@@ -216,7 +216,7 @@ const data: FolderType[] = [
         fileId: "1yprrZWFw3M2PgJZHWZqOdRfivpzAublZ",
       },
       {
-        name: "Transfer certificate",
+        name: " Sample Transfer certificate",
         type: "pdf",
         fileId: "1dvdkIFFXt8SQ35wpyFi3Q76iSg_Tibou",
       },
@@ -388,6 +388,8 @@ export default function MandatoryDisclosurePage({
     f.name.toLowerCase().includes(search.toLowerCase()),
   );
 
+
+  
   return (
     <main
       ref={pageRef}
@@ -406,15 +408,17 @@ export default function MandatoryDisclosurePage({
           {/* 🌟 INTRO */}
 
           <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 reveal">
-            <div className="relative overflow-hidden rounded-[24px] sm:rounded-[32px] lg:rounded-[40px] border border-slate-200/70 bg-gradient-to-br from-white via-blue-50/40 to-white shadow-[0_24px_80px_rgba(15,23,42,0.08)]">
-              <div className="absolute -top-24 left-1/2 h-56 w-56 -translate-x-1/2 rounded-full bg-blue-500/10 blur-[90px] sm:-top-28 sm:h-72 sm:w-72 sm:blur-[110px] lg:-top-32 lg:h-80 lg:w-80 lg:blur-[120px]" />
-              <div className="absolute bottom-0 right-0 h-44 w-44 rounded-full bg-sky-400/10 blur-[90px] sm:h-56 sm:w-56 sm:blur-[110px] lg:h-72 lg:w-72 lg:blur-[120px]" />
+            <div className="relative overflow-hidden rounded-[28px] border border-slate-200/70 bg-gradient-to-br from-white via-blue-50/40 to-white shadow-[0_24px_80px_rgba(15,23,42,0.08)] sm:rounded-[36px] lg:rounded-[40px]">
+              {/* Background effects */}
+              <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-blue-500/10 blur-[100px] sm:h-80 sm:w-80" />
+              <div className="pointer-events-none absolute bottom-0 right-0 h-64 w-64 rounded-full bg-sky-400/10 blur-[100px]" />
 
-              <div className="relative grid grid-cols-1 items-center gap-8 p-5 sm:gap-10 sm:p-8 md:p-10 lg:grid-cols-2 lg:gap-14 lg:p-16 xl:p-20">
+              <div className="relative grid grid-cols-1 items-center gap-10 p-5 sm:gap-12 sm:p-8 md:p-10 lg:grid-cols-2 lg:gap-14 lg:p-16 xl:p-20">
+                {/* LEFT CONTENT */}
                 <div className="order-2 max-w-2xl lg:order-1">
-                  <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-2 sm:px-5 mb-6 sm:mb-8">
-                    <span className="h-2 w-2 rounded-full bg-blue-600 animate-pulse" />
-                    <span className="text-[10px] sm:text-xs md:text-sm font-semibold tracking-[0.18em] text-blue-700 uppercase">
+                  <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-2 sm:mb-8">
+                    <span className="h-2 w-2 animate-pulse rounded-full bg-blue-600" />
+                    <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-blue-700 sm:text-xs">
                       Trust • Transparency • Excellence
                     </span>
                   </div>
@@ -435,24 +439,24 @@ export default function MandatoryDisclosurePage({
                     parents, and educational authorities.
                   </p>
 
-                  <p className="mt-4 max-w-xl text-[15px] leading-7 font-semibold text-slate-900 sm:text-base sm:leading-8">
+                  <p className="mt-4 max-w-xl text-[15px] font-semibold leading-7 text-slate-900 sm:text-base sm:leading-8">
                     Watch our official inspection video to experience our
                     campus, classrooms, facilities, and learning environment
                     firsthand.
                   </p>
 
-                  <div className="mt-7 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4 lg:mt-10">
+                  {/* VIDEO + FACULTY */}
+                  <div className="mt-7 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center lg:mt-10">
                     <a
                       href="https://youtu.be/n_K1pH4Q9ls?si=YlY5KYuZIQzQfDa_"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group inline-flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-500 px-6 py-4 text-sm sm:text-base font-semibold text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-blue-300 sm:w-auto sm:px-7"
+                      className="group inline-flex w-full items-center justify-center gap-3 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-500 px-6 py-4 text-sm font-semibold text-white shadow-xl shadow-blue-600/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-blue-300 sm:w-auto sm:px-7 sm:text-base"
                     >
                       <svg
-                        xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
                         fill="currentColor"
-                        className="h-5 w-5 transition-transform duration-300 group-hover:scale-110"
+                        className="h-5 w-5 transition-transform group-hover:scale-110"
                       >
                         <path d="M8 5v14l11-7z" />
                       </svg>
@@ -464,20 +468,19 @@ export default function MandatoryDisclosurePage({
                         <img
                           src="/changeimg/WhatsApp Image 2026-07-10 at 12.05.37.jpeg"
                           alt="Principal"
-                          className="h-8 w-8 rounded-full object-cover ring-2 ring-white sm:h-9 sm:w-9"
+                          className="h-9 w-9 rounded-full object-cover ring-2 ring-white"
                         />
                         <img
                           src="/changeimg/WhatsApp Image 2026-07-10 at 12.05.37 (1).jpeg"
                           alt="Teacher"
-                          className="h-8 w-8 rounded-full object-cover ring-2 ring-white sm:h-9 sm:w-9"
+                          className="h-9 w-9 rounded-full object-cover ring-2 ring-white"
                         />
                       </div>
-
                       <div className="min-w-0">
                         <p className="truncate font-semibold text-slate-900">
                           Expert Faculty
                         </p>
-                        <p className="truncate text-xs sm:text-sm text-slate-500">
+                        <p className="truncate text-xs text-slate-500 sm:text-sm">
                           Passionate Educators with Years of Experience
                         </p>
                       </div>
@@ -485,26 +488,40 @@ export default function MandatoryDisclosurePage({
                   </div>
                 </div>
 
+                {/* RIGHT VIDEO PREVIEW */}
                 <div className="relative order-1 lg:order-2">
-                  <div className="absolute inset-0 rounded-[24px] sm:rounded-[32px] bg-gradient-to-r from-blue-500/20 to-cyan-400/20 blur-2xl" />
+                  <div className="absolute inset-0 rounded-[28px] bg-gradient-to-r from-blue-500/20 to-cyan-400/20 blur-2xl sm:rounded-[32px]" />
 
-                  <div className="relative overflow-hidden rounded-[24px] sm:rounded-[32px] border border-slate-200 bg-white shadow-2xl">
+                  <div className="relative overflow-hidden rounded-[24px] border border-slate-200 bg-white shadow-2xl sm:rounded-[32px]">
                     <div className="aspect-video w-full">
                       <a
                         href="https://youtu.be/n_K1pH4Q9ls?si=YlY5KYuZIQzQfDa_"
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label="Watch official campus inspection video"
+                        className="group relative block h-full w-full"
                       >
                         <img
                           src="/changeimg/mountcarmel.png"
-                          alt="Mount Carmel School Thumbnail"
-                          className="h-full w-full object-auto"
+                          alt="Mount Carmel School Campus"
+                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />
+                        <div className="absolute inset-0 flex items-center justify-center bg-slate-950/20 transition-colors group-hover:bg-slate-950/35">
+                          <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/50 bg-white/20 text-white shadow-xl backdrop-blur-md transition-transform duration-300 group-hover:scale-110 sm:h-20 sm:w-20">
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="currentColor"
+                              className="ml-1 h-7 w-7 sm:h-9 sm:w-9"
+                            >
+                              <path d="M8 5v14l11-7z" />
+                            </svg>
+                          </span>
+                        </div>
                       </a>
                     </div>
                   </div>
 
-                  <div className="mt-4 rounded-2xl border border-slate-200 bg-white/95 px-4 py-4 shadow-xl backdrop-blur-xl sm:absolute sm:-bottom-6 sm:left-6 sm:mt-0 sm:px-6 sm:py-4">
+                  <div className="mt-4 rounded-2xl border border-slate-200 bg-white/95 px-4 py-4 shadow-xl backdrop-blur-xl sm:absolute sm:-bottom-6 sm:left-6 sm:mt-0 sm:px-6">
                     <div className="flex items-center gap-4">
                       <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-r from-blue-600 to-sky-500 text-xl text-white sm:h-12 sm:w-12">
                         ✓
@@ -514,11 +531,89 @@ export default function MandatoryDisclosurePage({
                           Official Campus Inspection
                         </h4>
                         <p className="text-sm text-slate-500">
-                          Real classrooms • Infrastructure • Facilities
+                          Real Classrooms • Infrastructure • Facilities
                         </p>
                       </div>
                     </div>
                   </div>
+                </div>
+
+                {/* FEATURED PDF — ONLY ONE DOCUMENT */}
+
+                {/* FULL-WIDTH OFFICIAL PDF SECTION */}
+                <div className="order-3 lg:col-span-2">
+                  <a
+                    href="https://drive.google.com/file/d/1ZFy_jHdTZp-Qi4cds2tT3zB4BJuiT_af/view?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Mandatory Disclosure PDF"
+                    className="group relative flex w-full flex-col gap-5 overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:rounded-3xl sm:p-7 lg:p-8"
+                  >
+                    {/* Subtle background accent */}
+                    <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-blue-50 blur-3xl transition-colors duration-500 group-hover:bg-sky-100" />
+
+                    {/* PDF INFORMATION */}
+                    <div className="relative flex min-w-0 items-center gap-4 sm:gap-6">
+                      {/* PDF ICON */}
+                      <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-red-50 text-red-500 ring-1 ring-red-100 transition-all duration-300 group-hover:bg-red-100 sm:h-20 sm:w-20">
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.6"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-9 w-9 sm:h-10 sm:w-10"
+                        >
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                          <path d="M14 2v6h6M8 13h8M8 17h5" />
+                        </svg>
+                      </div>
+
+                      {/* DOCUMENT TEXT */}
+                      <div className="min-w-0">
+                        <div className="mb-2 flex flex-wrap items-center gap-2">
+                          <span className="rounded-full bg-blue-50 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-blue-700">
+                            Official Document
+                          </span>
+                          <span className="text-xs font-medium text-slate-400">
+                            PDF
+                          </span>
+                        </div>
+
+                        <h3 className="text-lg font-bold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700 sm:text-xl lg:text-2xl">
+                          Mandatory Disclosure
+                        </h3>
+
+                        <p className="mt-1 text-sm leading-6 text-slate-500">
+                          View the official school disclosure and institutional
+                          information.
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* VIEW PDF ACTION */}
+                    <div className="relative flex shrink-0 items-center justify-between gap-4 border-t border-slate-100 pt-4 sm:border-0 sm:pt-0">
+                      <span className="text-xs text-slate-400 sm:hidden">
+                        Open official document
+                      </span>
+
+                      <span className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 group-hover:bg-blue-700 sm:px-6">
+                        View PDF
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.8"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                        >
+                          <path d="M7 17 17 7M7 7h10v10" />
+                        </svg>
+                      </span>
+                    </div>
+                  </a>
                 </div>
               </div>
             </div>

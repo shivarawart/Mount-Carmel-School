@@ -64,13 +64,13 @@ const data: FolderType[] = [
       {
         name: "Land Certificate 1",
         type: "pdf",
-        fileId: "1OJoxwU80BQlX2XP3hbRQogvja2V0DzJG",
+        fileId:
+          "1xuJEygy-yCsLjDFk0_Pz3K3gK-pxQ0iA",
       },
       {
         name: "Land Certificate 2",
         type: "pdf",
-        fileId:
-          "1yEZH_kBhn38NGXnsUBwPfddu3JDVioiR",
+        fileId: "1yEZH_kBhn38NGXnsUBwPfddu3JDVioiR",
       },
     ],
   },

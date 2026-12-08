@@ -62,13 +62,12 @@ const data: FolderType[] = [
         fileId: "1s5mhHGy1N8rTLLOEoXNEFfO4QjLEJGIo",
       },
       {
-        name: "Land Certificate 1",
+        name: "Building Certificate",
         type: "pdf",
-        fileId:
-          "1xuJEygy-yCsLjDFk0_Pz3K3gK-pxQ0iA",
+        fileId: "1kG8zcpfqDIX3ZbrOyfvPLfC5Yk2iLjNc",
       },
       {
-        name: "Land Certificate 2",
+        name: "Land Certificate ",
         type: "pdf",
         fileId: "1yEZH_kBhn38NGXnsUBwPfddu3JDVioiR",
       },
@@ -115,6 +114,11 @@ const data: FolderType[] = [
     name: "Staff & Administration",
     files: [
       {
+        name: "NEW Staff Details",
+        type: "pdf",
+        fileId: "1Z-29Ghi4v9-Hpu4R1Z-6w40Qv8kw1pcW",
+      },
+      {
         name: "PTI",
         type: "pdf",
         fileId: "1x-gI1SV_xT-fxOvqM7kSJ3326mnSrE7o",
@@ -149,11 +153,7 @@ const data: FolderType[] = [
         type: "pdf",
         fileId: "12cXhnMiFfFz8QsOjyMSqLAzfr0uiqPgh",
       },
-      {
-        name: "NEW Staff Details",
-        type: "pdf",
-        fileId: "1x-ceBXgc7_T-YTddCvf8UNmCyIAAlayv",
-      },
+
       {
         name: " LIBRARIAN",
         type: "pdf",

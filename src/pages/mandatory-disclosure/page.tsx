@@ -35,6 +35,12 @@ const data: FolderType[] = [
     name: "Mandatory Disclosure",
     files: [
       {
+        name: "Teacher Student Ratio",
+        type: "pdf",
+        fileId: "1pNVvLNswg_VPhWZ-GrTdxepCd8C0MTZh",
+      },
+
+      {
         name: "Affiliation Certificate",
         type: "pdf",
         fileId: "1Ui3EtER3BIB9TUHkuB6AYJNQJi0AB79A",
@@ -169,6 +175,11 @@ const data: FolderType[] = [
     name: "Staff & Administration",
     files: [
       {
+        name: "Teacher Student Ratio",
+        type: "pdf",
+        fileId: "1pNVvLNswg_VPhWZ-GrTdxepCd8C0MTZh",
+      },
+      {
         name: "NEW Staff Details",
         type: "pdf",
         fileId: "1Z-29Ghi4v9-Hpu4R1Z-6w40Qv8kw1pcW",
@@ -218,8 +229,13 @@ const data: FolderType[] = [
   },
 
   {
-    name: "Finance & Infrastructure",
+    name: "General Details",
     files: [
+      {
+        name: "Teacher Student Ratio",
+        type: "pdf",
+        fileId: "1pNVvLNswg_VPhWZ-GrTdxepCd8C0MTZh",
+      },
       {
         name: "Building Safety Certificate",
         type: "pdf",
@@ -596,80 +612,7 @@ export default function MandatoryDisclosurePage({
                 {/* FEATURED PDF — ONLY ONE DOCUMENT */}
 
                 {/* FULL-WIDTH OFFICIAL PDF SECTION */}
-                <div className="order-3 lg:col-span-2">
-                  <a
-                    href="https://drive.google.com/file/d/1ZFy_jHdTZp-Qi4cds2tT3zB4BJuiT_af/view?usp=drive_link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="View Mandatory Disclosure PDF"
-                    className="group relative flex w-full flex-col gap-5 overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:rounded-3xl sm:p-7 lg:p-8"
-                  >
-                    {/* Subtle background accent */}
-                    <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-blue-50 blur-3xl transition-colors duration-500 group-hover:bg-sky-100" />
-
-                    {/* PDF INFORMATION */}
-                    <div className="relative flex min-w-0 items-center gap-4 sm:gap-6">
-                      {/* PDF ICON */}
-                      <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-red-50 text-red-500 ring-1 ring-red-100 transition-all duration-300 group-hover:bg-red-100 sm:h-20 sm:w-20">
-                        <svg
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.6"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          className="h-9 w-9 sm:h-10 sm:w-10"
-                        >
-                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                          <path d="M14 2v6h6M8 13h8M8 17h5" />
-                        </svg>
-                      </div>
-
-                      {/* DOCUMENT TEXT */}
-                      <div className="min-w-0">
-                        <div className="mb-2 flex flex-wrap items-center gap-2">
-                          <span className="rounded-full bg-blue-50 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-blue-700">
-                            Official Document
-                          </span>
-                          <span className="text-xs font-medium text-slate-400">
-                            PDF
-                          </span>
-                        </div>
-
-                        <h3 className="text-lg font-bold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700 sm:text-xl lg:text-2xl">
-                          Mandatory Disclosure
-                        </h3>
-
-                        <p className="mt-1 text-sm leading-6 text-slate-500">
-                          View the official school disclosure and institutional
-                          information.
-                        </p>
-                      </div>
-                    </div>
-
-                    {/* VIEW PDF ACTION */}
-                    <div className="relative flex shrink-0 items-center justify-between gap-4 border-t border-slate-100 pt-4 sm:border-0 sm:pt-0">
-                      <span className="text-xs text-slate-400 sm:hidden">
-                        Open official document
-                      </span>
-
-                      <span className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 group-hover:bg-blue-700 sm:px-6">
-                        View PDF
-                        <svg
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.8"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
-                        >
-                          <path d="M7 17 17 7M7 7h10v10" />
-                        </svg>
-                      </span>
-                    </div>
-                  </a>
-                </div>
+              
               </div>
             </div>
           </div>
@@ -814,6 +757,80 @@ export default function MandatoryDisclosurePage({
       {activeFile && (
         <PreviewModal file={activeFile} onClose={() => setActiveFile(null)} />
       )}
+        <div className="order-3 lg:col-span-2">
+                  <a
+                    href="https://drive.google.com/file/d/1ZFy_jHdTZp-Qi4cds2tT3zB4BJuiT_af/view?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Mandatory Disclosure PDF"
+                    className="group relative flex w-full flex-col gap-5 overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:flex-row sm:items-center sm:justify-between sm:gap-8 sm:rounded-3xl sm:p-7 lg:p-8"
+                  >
+                    {/* Subtle background accent */}
+                    <div className="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-blue-50 blur-3xl transition-colors duration-500 group-hover:bg-sky-100" />
+
+                    {/* PDF INFORMATION */}
+                    <div className="relative flex min-w-0 items-center gap-4 sm:gap-6">
+                      {/* PDF ICON */}
+                      <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-red-50 text-red-500 ring-1 ring-red-100 transition-all duration-300 group-hover:bg-red-100 sm:h-20 sm:w-20">
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.6"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-9 w-9 sm:h-10 sm:w-10"
+                        >
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                          <path d="M14 2v6h6M8 13h8M8 17h5" />
+                        </svg>
+                      </div>
+
+                      {/* DOCUMENT TEXT */}
+                      <div className="min-w-0">
+                        <div className="mb-2 flex flex-wrap items-center gap-2">
+                          <span className="rounded-full bg-blue-50 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-blue-700">
+                            Official Document
+                          </span>
+                          <span className="text-xs font-medium text-slate-400">
+                            PDF
+                          </span>
+                        </div>
+
+                        <h3 className="text-lg font-bold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700 sm:text-xl lg:text-2xl">
+                          Mandatory Disclosure Details | SARAS 7.0
+                        </h3>
+
+                        <p className="mt-1 text-sm leading-6 text-slate-500">
+                          View the official school disclosure and institutional
+                          information.
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* VIEW PDF ACTION */}
+                    <div className="relative flex shrink-0 items-center justify-between gap-4 border-t border-slate-100 pt-4 sm:border-0 sm:pt-0">
+                      <span className="text-xs text-slate-400 sm:hidden">
+                        Open official document
+                      </span>
+
+                      <span className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 group-hover:bg-blue-700 sm:px-6">
+                        View PDF
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.8"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                        >
+                          <path d="M7 17 17 7M7 7h10v10" />
+                        </svg>
+                      </span>
+                    </div>
+                  </a>
+                </div>
     </main>
   );
 }

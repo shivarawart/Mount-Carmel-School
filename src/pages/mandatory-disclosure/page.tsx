@@ -32,7 +32,7 @@ type FolderType = {
 // --- Data ---
 const data: FolderType[] = [
   {
-    name: "General Information",
+    name: "Mandatory Disclosure",
     files: [
       {
         name: "Affiliation Certificate",
@@ -70,6 +70,61 @@ const data: FolderType[] = [
         name: "Land Certificate ",
         type: "pdf",
         fileId: "1yEZH_kBhn38NGXnsUBwPfddu3JDVioiR",
+      },
+      {
+        name: "Building Safety Certificate",
+        type: "pdf",
+        fileId: "1rlZJp3tPu1NunPy9pY-eS8nhno2XUGKN",
+      },
+      {
+        name: "School Report Form 6",
+        type: "pdf",
+        fileId: "1XXjIk5UZgOEliPnKWXE8o2qPSzR3qWAF",
+      },
+      {
+        name: "Hygienic Certificate",
+        type: "pdf",
+        fileId: "1xAWRnGem-ffUI-S90q9-LVAjr9FpaFZO",
+      },
+      {
+        name: " School Infrastructure",
+        type: "pdf",
+        fileId: "15tzHxqC9BOcxtiVnskKEPQO1z3VOE7MD",
+      },
+      {
+        name: "General Information",
+        type: "pdf",
+        fileId: "1M_INPl6e1IXWSU5TCrnTMiCZrlSoaCwD",
+      },
+      {
+        name: " Sample School Leaving certificate",
+        type: "pdf",
+        fileId: "1ozBVKk0mff9fSxPFKnvYBd5aMu8vd_zf",
+      },
+      {
+        name: "Teacher Training (2025-26)",
+        type: "pdf",
+        fileId: "175SC4d1aXTh-SGkP4AUjPdXXDmCfR33x",
+      },
+      {
+        name: "Teacher Training (2026-27)",
+        type: "pdf",
+        fileId: "1yprrZWFw3M2PgJZHWZqOdRfivpzAublZ",
+      },
+      {
+        name: " Sample Transfer certificate",
+        type: "pdf",
+        fileId: "1dvdkIFFXt8SQ35wpyFi3Q76iSg_Tibou",
+      },
+      {
+        name: " Mci curriculum",
+        type: "pdf",
+        fileId: "1VOEb0RNszlcPj_Cs1x2QhKq-d4ac1-6H",
+      },
+      {
+        name: "Fire Safety Certificate",
+        type: "pdf",
+        fileId: "18BUI-YutYDi3cThOzD80T2_45AXf1n2s",
       },
     ],
   },
@@ -196,7 +251,7 @@ const data: FolderType[] = [
     name: "Public Mandatory-disclosure",
     files: [
       {
-        name: "Public Disclosure",
+        name: "General Information",
         type: "pdf",
         fileId: "1M_INPl6e1IXWSU5TCrnTMiCZrlSoaCwD",
       },

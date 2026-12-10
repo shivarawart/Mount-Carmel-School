@@ -35,12 +35,6 @@ const data: FolderType[] = [
     name: "Mandatory Disclosure",
     files: [
       {
-        name: "Teacher Student Ratio",
-        type: "pdf",
-        fileId: "1pNVvLNswg_VPhWZ-GrTdxepCd8C0MTZh",
-      },
-
-      {
         name: "Affiliation Certificate",
         type: "pdf",
         fileId: "1Ui3EtER3BIB9TUHkuB6AYJNQJi0AB79A",
@@ -61,6 +55,11 @@ const data: FolderType[] = [
         type: "pdf",
         fileId: "1pPjpT-3__Pb-RTrxJqfHz0kKzBPgMglF",
       },
+      {
+        name: "Teacher Student Ratio",
+        type: "pdf",
+        fileId: "1pNVvLNswg_VPhWZ-GrTdxepCd8C0MTZh",
+      },
 
       {
         name: "NOC",
@@ -70,7 +69,8 @@ const data: FolderType[] = [
       {
         name: "Building Certificate",
         type: "pdf",
-        fileId: "1kG8zcpfqDIX3ZbrOyfvPLfC5Yk2iLjNc",
+        fileId:
+          "1xuJEygy-yCsLjDFk0_Pz3K3gK-pxQ0iA",
       },
       {
         name: "Land Certificate ",

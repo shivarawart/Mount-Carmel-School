@@ -6,13 +6,10 @@ import Button from "./Button";
 import { Link } from "react-router-dom";
 
 const images = [
-  "/assets/image31.jpeg",
-  "/assets/image23.jpeg",
-  "/assets/image21.jpeg",
-  "/assets/image6.jpeg",
-  "/assets/image29.jpeg",
+  
   "/assets/image13.jpeg",
-  "/changeimg/WhatsApp Image 2026-07-10 at 12.17.02.jpeg"
+  "/changeimg/WhatsApp Image 2026-07-10 at 12.17.02.jpeg",
+  "/newimg/Pariksha Pe Charcha 2027 School Banner.png",
 ];
 
 const Banner = () => {
@@ -130,3 +127,9 @@ const Banner = () => {
 };
 
 export default Banner;
+
+// "/assets/image31.jpeg",
+  // "/assets/image23.jpeg",
+  // "/assets/image21.jpeg",
+  // "/assets/image6.jpeg",
+  // "/assets/image29.jpeg",
